@@ -73,6 +73,7 @@ The Google Cloud Associate Engineer is the beginner certfication in the GCP ecos
 
 ### Practice Exams / Tests
 - #### [Official Practice Exam](https://cloud.google.com/certification/practice-exam/cloud-engineer)
+- #### [ExamCert - Free GCP ACE Practice Questions](https://www.examcert.app/exams/gcp-ace/)
 
 ### Books
 - #### ["Google Cloud Certified Associate Cloud Engineer Study Guide" by Dan Sullivan](https://www.amazon.com/Google-Cloud-Certified-Associate-Engineer/dp/1119564417)
@@ -114,6 +115,7 @@ The Google Cloud Professional Architect certification requires skills on how to 
 
 ### Practice Exams / Tests
 - #### [Official Practice Test](https://cloud.google.com/certification/practice-exam/cloud-architect)
+- #### [ExamCert - Free GCP PCA Practice Questions](https://www.examcert.app/exams/gcp-pca/)
 - #### [Udemy - GCP - Professional Cloud Architect (Test your knowledge)](https://www.udemy.com/google-certified-professional-cloud-architect/)
 - #### [Udemy - GCP - Google Cloud Certified - Architect Practice Questions](https://www.udemy.com/google-cloud-certified-architect-practice-questions/)
 - #### [Whizlabs - GCP - Google Cloud Certified - Architect Practice Questions](https://www.whizlabs.com/google-cloud-certified-professional-cloud-architect/)
@@ -158,6 +160,7 @@ The Google Cloud Professional Data Engineer certification requires a good unders
 
 ### Practice Exams / Tests
 - #### [Official Practice Exam](https://cloud.google.com/certification/practice-exam/data-engineer)
+- #### [ExamCert - Free GCP PDE Practice Questions](https://www.examcert.app/exams/gcp-pde/)
 - #### [Udemy - "Google Cloud - Professional Data Engineer Practice Exams"](https://www.udemy.com/google-cloud-certified-professional-data-engineer-practice-exams/)
 
 
